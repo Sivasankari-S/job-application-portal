@@ -1,124 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="index.css">
-    <link  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
-    <style>
-        h2{
-            color: darkblue;
-        }
-    
-        h1{
-            color: indigo;
-        }
-        .body{
-        background-image: url(bg\ image.png);
-        padding-top: 3rem;
-        background-size:contain;
-        /* font-family: 'Lucida Sans Regular'; */
-        font-family: 'Lucida Sans';
-        padding: 20px;
-        
-      }
-      form{
-        color: white;
-        font-weight: 700;
-      }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+    h2 {
+      color: darkblue;
+    }
+
+    h1 {
+      color: indigo;
+    }
+
+    .body {
+      background-image: url(bg\ image.png);
+      padding-top: 3rem;
+      background-size: contain;
+      /* font-family: 'Lucida Sans Regular'; */
+      font-family: 'Lucida Sans';
+      padding: 20px;
+
+    }
+
+    form {
+      color: white;
+      font-weight: 700;
+    }
+  </style>
 </head>
+
 <body class="body">
-    <header>
-  <a href="Application.html">
-  <img class="logo" src="logo.png" alt="Logo" width="40" height="40" style="text-align: left;">
-  </a>
-  
-  <nav>
-    <a href="Application.html" style="display: inline;">Home</a> 
-    <a href="Hire.html" style="display: inline;"> Hire</a>
-    <a href="Form.html" style="display: inline;" >Apply</a> 
+  <header>
+    <a href="Application.html">
+      <img class="logo" src="logo.png" alt="Logo" width="40" height="40" style="text-align: left;">
+    </a>
+
+    <nav>
+      <a href="Application.html" style="display: inline;">Home</a>
+      <a href="Hire.html" style="display: inline;"> Hire</a>
+      <a href="Form.html" style="display: inline;">Apply</a>
+      <a href="careers.html" style="display: inline;">Careers</a>
+      <a href="aboutus.html" style="display: inline;">About</a>
+      <a href="contactus.html" style="display: inline;">Contact</a>
+      <a href="locations.html" style="display: inline;">Locations</a>
+      <a href="privacystatement.html" style="display: inline;">Privacy Statement</a>
+      <a href="termsandconditions.html" style="display: inline;">Terms & Conditions</a>
     </nav>
-    <div class="icon" >
-      <a href="Login page.html" >
-      <i class="fa-solid fa-user">
-      </i></a>
-    </header>
-    <div class="form"></div>
-    <form action="SubmittionPage.html" >
+    <div class="icon">
+      <a href="Login page.html">
+        <i class="fa-solid fa-user">
+        </i></a>
+  </header>
+  <div class="form"></div>
+  <form action="SubmittionPage.html">
     <h2>Employee Details</h2>
-        <div class="field">
-        <label for="Role"> Position applied for :</label>
-        <select name="Role" id="Role">
+    <div class="field">
+      <label for="Role"> Position applied for :</label>
+      <select name="Role" id="Role">
         <option value="Select">Select</option>
-        <option value="Fresher / Junior">Fresher / Junior</option>
-        <option value="Experienced">Experienced</option>   
-        </select>
-        </div>
-        
+        <option value="Fresher / Junior">Fresher - Junior Software Developer</option>
+        <option value="Fresher / Junior">Fresher - Junior App Developer</option>
+        <option value="Experienced">Experienced - Senior Software Developer</option>
+        <option value="Experienced">Experienced - Technical Lead / Lead Programmer</option>
+      </select>
+    </div>
+
+    <ul style="list-style: none; padding-left: 0;">
+      <li>
         <div class="field">
-        <p style="text-decoration: underline;">If experienced</p>
+          <p style="text-decoration: underline;">If experienced</p>
         </div>
-        
+      </li>
+
+      <li>
         <div class="field">
-        <label for="desired"> Previous salary in LPA :</label>
-        <input type="number" name="count"  >
+          <label for="previous">Previous salary in LPA:</label>
+          <input type="number" name="previous" id="previous">
         </div>
-        <br>
-        <div class="field"><label for="desired"> Expected salary in LPA :</label>
-        <input type="number" name="count"  >
-        </div><br>
-        <div class="field"><label for name1> Experience certificate</label>
-        <input type="file" name="document"  >
-        
-        </div><br>
-        <div class="field"><label for="desired"> Employee desired :</label>
-        <input type="radio" name="desired" value="Full Time">Full Time 
-        <input type="radio" name="desired" value="Part Time">Part Time
-        </div><br>
-        <div class="field"><label for="loction1"> Preferred locations 1 :</label>
-        <input type="radio" name="loction1" value="Chennai">Chennai 
-        <input type="radio" name="loction1" value="Bangalore">Bangalore
-        <input type="radio" name="loction1" value="Coimbatore">Coimbatore
-        </div><br>
-        <div class="field"><label for="loction2"> Preferred locations 2 :</label>
-        <input type="radio" name="loction2" value="Chennai">Chennai 
-        <input type="radio" name="loction2" value="Bangalore">Bangalore
-        <input type="radio" name="loction2" value="Coimbatore">Coimbatore
-        </div><br>
-        <div class="field"><label for ="loction3"> Preferred locations 3 :</label>
-        <input type="radio" name="loction3" value="Chennai">Chennai 
-        <input type="radio" name="loction3" value="Bangalore">Bangalore
-        <input type="radio" name="loction3" value="Coimbatore">Coimbatore
-        </div><br>
-        <div class="field"><label for="shift"> Are you interested to work in any shift? :</label>
-        <input type="radio"  name="shift" value="Yes">Yes 
-        <input type="radio" name="shift" value="No">No
-        </div><br>
-        
-        <h2>Required documents</h2>
-        <p>In order for your applicaation to be processed in timely manner, please ensure your application package includes following documents</p>
-        
-        <div class="field"><label for="app form"> 1. Application form </label>
-        <input type="file" name="app form" class="file"  >
-        </div><br>
-        <div class="field"><label for="Education form"> 2. Educational certificate </label>
-        <input type="file" name="Education form"  >
-        </div><br>
-        <div class="field"><label for="proof document"> 3. PAN/Aadhaar card</label>
-        <input type="file" name="proof document"  >
-        </div><br>
-        <br>
+      </li>
+
+      <li>
         <div class="field">
-        <input type="checkbox" name="agreement" required >
-        <label for="agreement" style="color:darkblue ; font-weight: 800;"> <strong>I accept all terms & conditions mentioned above </strong></label>
-        </div><br>
-        <br>
-        <a href="form.html" > back</a>
-        <input type="submit" name="Apply" >
-        </form>
-        <div>
-        
+          <label for="expected">Expected salary in LPA:</label>
+          <input type="number" name="expected" id="expected">
+        </div>
+      </li>
+
+      <li>
+        <div class="field">
+          <label for="experience_cert">Experience Certificate:</label>
+          <input type="file" name="experience_cert" id="experience_cert">
+        </div>
+      </li>
+    </ul>
+
+    <div class="field"><label for="desired"> Employee desired :</label>
+      <input type="radio" name="desired" value="Full Time">Full Time
+      <input type="radio" name="desired" value="Part Time">Part Time
+    </div><br>
+    <div class="field"><label for="loction1"> Preferred locations 1 :</label>
+      <input type="radio" name="loction1" value="Chennai">Chennai
+      <input type="radio" name="loction1" value="Bangalore">Bangalore
+      <input type="radio" name="loction1" value="Coimbatore">Coimbatore
+    </div><br>
+    <div class="field"><label for="loction2"> Preferred locations 2 :</label>
+      <input type="radio" name="loction2" value="Chennai">Chennai
+      <input type="radio" name="loction2" value="Bangalore">Bangalore
+      <input type="radio" name="loction2" value="Coimbatore">Coimbatore
+    </div><br>
+    <div class="field"><label for="loction3"> Preferred locations 3 :</label>
+      <input type="radio" name="loction3" value="Chennai">Chennai
+      <input type="radio" name="loction3" value="Bangalore">Bangalore
+      <input type="radio" name="loction3" value="Coimbatore">Coimbatore
+    </div><br>
+    <div class="field"><label for="shift"> Are you interested to work in any shift? :</label>
+      <input type="radio" name="shift" value="Yes">Yes
+      <input type="radio" name="shift" value="No">No
+    </div><br>
+
+    <h2>Required documents</h2>
+    <p>In order for your applicaation to be processed in timely manner, please ensure your application package includes
+      following documents</p>
+
+    <div class="field"><label for="app form"> 1. Application form </label>
+      <input type="file" name="app form" class="file">
+    </div><br>
+    <div class="field"><label for="Education form"> 2. Educational certificate </label>
+      <input type="file" name="Education form">
+    </div><br>
+    <div class="field"><label for="proof document"> 3. PAN/Aadhaar card</label>
+      <input type="file" name="proof document">
+    </div><br>
+    <br>
+    <div class="field">
+      <input type="checkbox" name="agreement" required>
+      <label for="agreement" style="color:darkblue ; font-weight: 800;"> <strong>I accept all terms & conditions
+          mentioned above </strong></label>
+    </div><br>
+    <br>
+    <a href="form.html"> back</a>
+    <input type="submit" name="Apply">
+  </form>
+  <div>
+
 </body>
+
 </html>
